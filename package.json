@@ -15,7 +15,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
     "@modyfi/vite-plugin-yaml": "1.1.1",
-    "@vitejs/plugin-react": "6.3.0",
+    "@vitejs/plugin-react": "6.3.1",
     "bulma": "1.0.4",
     "postcss": "8.5.34",
     "prettier": "3.10.1",
